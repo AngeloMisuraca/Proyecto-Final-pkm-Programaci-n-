@@ -1,0 +1,14 @@
+C:\Users\angel\Desktop\Proyecto final programacion\obj\Debug\net9.0\Proyecto final programacion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\angel\Desktop\Proyecto final programacion\obj\Debug\net9.0\Proyecto final programacion.AssemblyInfoInputs.cache
+C:\Users\angel\Desktop\Proyecto final programacion\obj\Debug\net9.0\Proyecto final programacion.AssemblyInfo.cs
+C:\Users\angel\Desktop\Proyecto final programacion\obj\Debug\net9.0\Proyecto final programacion.csproj.CoreCompileInputs.cache
+C:\Users\angel\Desktop\Proyecto final programacion\bin\Debug\net9.0\Proyecto final programacion.exe
+C:\Users\angel\Desktop\Proyecto final programacion\bin\Debug\net9.0\Proyecto final programacion.deps.json
+C:\Users\angel\Desktop\Proyecto final programacion\bin\Debug\net9.0\Proyecto final programacion.runtimeconfig.json
+C:\Users\angel\Desktop\Proyecto final programacion\bin\Debug\net9.0\Proyecto final programacion.dll
+C:\Users\angel\Desktop\Proyecto final programacion\bin\Debug\net9.0\Proyecto final programacion.pdb
+C:\Users\angel\Desktop\Proyecto final programacion\obj\Debug\net9.0\Proyecto final programacion.dll
+C:\Users\angel\Desktop\Proyecto final programacion\obj\Debug\net9.0\refint\Proyecto final programacion.dll
+C:\Users\angel\Desktop\Proyecto final programacion\obj\Debug\net9.0\Proyecto final programacion.pdb
+C:\Users\angel\Desktop\Proyecto final programacion\obj\Debug\net9.0\Proyecto final programacion.genruntimeconfig.cache
+C:\Users\angel\Desktop\Proyecto final programacion\obj\Debug\net9.0\ref\Proyecto final programacion.dll
